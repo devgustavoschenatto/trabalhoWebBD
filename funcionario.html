@@ -1,0 +1,39 @@
+<!DOCTYPE HTML>
+<HTML>
+    <head>
+        <style>
+            body {
+                display: grid;
+                place-content: center;
+                justify-items: center;
+                min-height: 100vh;
+                margin: 0;
+                text-align: center;
+            }
+            h3 {
+                border: 1px solid black;
+                padding: 10px 20px;
+                margin: 5px 0;
+                width: 150px;
+                box-shadow: 1px 1px 1px black;
+            }
+        </style>
+    </head>
+<meta charset="utf-8"/>
+<BODY>
+   <h1>Cadastro de Fornecedores</h1>
+    <form action="fornecedorInsert.php" method="post">
+
+   <b> Nome:</b> <input type="text" name="input_nome" size="20">
+       </br></br>
+
+   <b> CNPJ:</b> <input type="text" name="input_cnpj" size="20">
+       </br></br>
+
+    <b> Telefone: </b> <input type="text" name="input_telefone" size="20">
+       </br></br>
+
+   <input type="reset" value="Limpar">   <input type="submit" value="Cadastrar">
+   </form>
+</BODY>
+</HTML>

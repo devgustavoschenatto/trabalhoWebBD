@@ -1,0 +1,52 @@
+<!DOCTYPE HTML>
+<HTML>
+    <head>
+        <style>
+            body {
+                display: grid;
+                place-content: center;
+                justify-items: center;
+                min-height: 100vh;
+                margin: 0;
+                text-align: center;
+            }
+            h3 {
+                border: 1px solid black;
+                padding: 10px 20px;
+                margin: 5px 0;
+                width: 150px;
+                box-shadow: 1px 1px 1px black;
+            }
+            div {
+                text-align: left;
+            }
+        </style>
+    </head>
+<meta charset="utf-8"/>
+<BODY>
+   <h1>Recebimento de Mercadoria</h1>
+    <form action="itemInsert.php" method="post">
+    <div>
+
+   <b> NF: </b> <input type="text" name="input_nota_fiscal" size="10">
+       <br></br>
+
+   <b> CNPJ do fornecedor:</b> <input type="text" name="input_cnpj_fornecedor" size="10">
+       <br></br>
+    
+   <b> Código do Item:</b> <input type="int" name="input_codigo_item" size="10">
+       <br></br>
+
+   <b> Funcionário:</b> <input type="int" name="input_codigo_funcionario" size="10">
+       <br></br>
+
+   <b> Quantidade:</b> <input type="int" name="input_quantidade" size="10">
+       <br></br>
+
+   <b> Data do Recebimento:</b> <input type="int" name="input_data_recebimento" size="10">
+       <br></br>
+    </div>
+   <input type="reset" value="Limpar">   <input type="submit" value="Cadastrar">
+   </form>
+</BODY>
+</HTML>

@@ -1,0 +1,46 @@
+<!DOCTYPE HTML>
+<HTML>
+    <head>
+        <style>
+            body {
+                display: grid;
+                place-content: center;
+                justify-items: center;
+                min-height: 100vh;
+                margin: 0;
+                text-align: center;
+            }
+            h3 {
+                border: 1px solid black;
+                padding: 10px 20px;
+                margin: 5px 0;
+                width: 150px;
+                box-shadow: 1px 1px 1px black;
+            }
+            div {
+                text-align: left;
+            }
+        </style>
+    </head>
+<meta charset="utf-8"/>
+<BODY>
+   <h1>Cadastro de Itens</h1>
+    <form action="itemInsert.php" method="post">
+    <div>
+
+   <b> Nome:</b> <input type="text" name="input_nome" size="20">
+       <br></br>
+
+   <b> Referência:</b> <input type="text" name="input_referencia" size="16">
+       <br></br>
+    
+   <b> Quantidade:</b> <input type="int" name="input_quantidade" size="5">
+       <br></br>
+
+   <b> Preço:</b> <input type="int" name="input_preco" size="5">
+       <br></br>
+    </div>
+   <input type="reset" value="Limpar">   <input type="submit" value="Cadastrar">
+   </form>
+</BODY>
+</HTML>

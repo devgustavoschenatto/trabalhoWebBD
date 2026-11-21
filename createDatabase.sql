@@ -12,6 +12,7 @@ CREATE TABLE funcionario (
 
 CREATE TABLE item (
   codigo VARCHAR(20) PRIMARY KEY,
+  nome VARCHAR(100) NOT NULL,
   referencia VARCHAR(100) NOT NULL,
   quantidade INT NOT NULL DEFAULT 0,
   preco DECIMAL(10,2) NOT NULL

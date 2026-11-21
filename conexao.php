@@ -1,7 +1,7 @@
 <?php
  function conectaBD(){
    $servername = "localhost";
-   $database = "pedido";
+   $database = "gestao_estoque";
    $username = "root";
    $password = "";
 

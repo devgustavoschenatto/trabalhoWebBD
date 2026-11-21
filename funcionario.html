@@ -1,6 +1,8 @@
 <!DOCTYPE HTML>
 <HTML>
     <head>
+        <meta charset="utf-8"/>
+        <title>Cadastro de Funcionários</title>
         <style>
             body {
                 display: grid;
@@ -17,23 +19,27 @@
                 width: 150px;
                 box-shadow: 1px 1px 1px black;
             }
+            div {
+                text-align: left;
+            }
         </style>
     </head>
-<meta charset="utf-8"/>
 <BODY>
-   <h1>Cadastro de Fornecedores</h1>
-    <form action="fornecedorInsert.php" method="post">
-
-   <b> Nome:</b> <input type="text" name="input_nome" size="20">
-       </br></br>
-
-   <b> CNPJ:</b> <input type="text" name="input_cnpj" size="20">
-       </br></br>
-
-    <b> Telefone: </b> <input type="text" name="input_telefone" size="20">
-       </br></br>
-
+   <h1>Cadastro de Funcionários</h1>
+    <form action="funcionarioInsert.php" method="post">
+    <div>
+ 
+   <b> Código:</b> <input type="text" name="input_codigo" size="20" maxlength="20" required>
+       <br></br>
+ 
+   <b> Nome:</b> <input type="text" name="input_nome" size="30" maxlength="100" required>
+       <br></br>
+ 
+   <b> Cargo:</b> <input type="text" name="input_cargo" size="20" maxlength="50" required>
+       <br></br>
+    </div>
    <input type="reset" value="Limpar">   <input type="submit" value="Cadastrar">
    </form>
 </BODY>
 </HTML>
+ 

@@ -1,0 +1,14 @@
+<?php
+    // criar conexao
+    include_once("conexao.php");
+    $conexao= conectaBD();
+
+    $codigo = filter_input(INPUT_GET, "var_codigo");
+    $dados= "DELETE FROM item WHERE codigo = '{$codigo}'";
+
+    mysqli_query($conexao, $dados) or die(mysqli_error($conexao));
+
+    echo "Excluído com Sucesso!";
+
+    mysqli_close($conexao);
+?>

@@ -54,13 +54,12 @@
                 <td><?php echo $i['cargo'];?></td>
  
                 <td><a href="<?php echo "funcionarioEditar.php?var_codigo=". urlencode($i['codigo'])."&var_nome=".urlencode($i['nome'])."&var_cargo=".urlencode($i['cargo'])?>">Alterar</a></td>
-                <td><a href="<?php echo "funcionariosDelete.php?var_codigo=". urlencode($i['codigo'])?>">Excluir</a></td>
-             </tr>
+                <td><a href="<?php echo "funcionarioDelete.php?var_codigo=". urlencode($i['codigo'])?>">Excluir</a></td></tr>
             <?php
            }
             ?>
      </table>
-     <h4><a href="fornecedor.html">Cadastrar novo Usuário</a></h4>
+     <h4><a href="funcionario.html">Cadastrar novo Usuário</a></h4>
      <h4><a href="index.html">Voltar ao início</a></h4>
  
      <?php

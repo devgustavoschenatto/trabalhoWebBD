@@ -37,6 +37,8 @@
         <td><b>Funcionário</b></td>
         <td><b>Status</b></td>
         <td><b>Data</b></td>
+        <td><b>Alterar</b></td>
+        <td><b>Excluir</b></td>
      </tr>
 
        <?php
@@ -65,6 +67,9 @@
                 <td><?php echo $i['codigo_funcionario'] . " - " . $i['nomefuncionario'];?></td>
                 <td><?php echo $i['status'];?></td>
                 <td><?php echo date("d/m/Y H:i", strtotime($i['data_pedido']));?></td>
+
+                <td><a href="<?php echo "separacaoEditar.php?var_id=". urlencode($i['id'])."&var_cliente=".urlencode($i['cliente'])."&var_codigo_item=".urlencode($i['codigo_item'])."&var_quantidade=".urlencode($i['quantidade'])."&var_codigo_funcionario=".urlencode($i['codigo_funcionario'])."&var_status=".urlencode($i['status'])?>">Alterar</a></td>
+                <td><a href="<?php echo "separacaoDelete.php?var_id=". urlencode($i['id'])?>">Excluir</a></td>
              </tr>
             <?php
            }

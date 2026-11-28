@@ -37,6 +37,8 @@
         <td><b>Quantidade</b></td>
         <td><b>Funcionário</b></td>
         <td><b>Data</b></td>
+        <td><b>Alterar</b></td>
+        <td><b>Excluir</b></td>
      </tr>
  
        <?php
@@ -68,6 +70,9 @@
                 <td><?php echo $i['quantidade'];?></td>
                 <td><?php echo $i['codigo_funcionario'] . " - " . $i['nomefuncionario'];?></td>
                 <td><?php echo date("d/m/Y H:i", strtotime($i['data_recebimento']));?></td>
+
+                <td><a href="<?php echo "recebimentoEditar.php?var_id=". urlencode($i['id'])."&var_nota_fiscal=".urlencode($i['nota_fiscal'])."&var_cnpj_fornecedor=".urlencode($i['cnpj_fornecedor'])."&var_codigo_item=".urlencode($i['codigo_item'])."&var_codigo_funcionario=".urlencode($i['codigo_funcionario'])."&var_quantidade=".urlencode($i['quantidade'])?>">Alterar</a></td>
+                <td><a href="<?php echo "recebimentoDelete.php?var_id=". urlencode($i['id'])?>">Excluir</a></td>
              </tr>
             <?php
            }
